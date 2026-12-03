@@ -201,7 +201,7 @@
 									}
 								}
 
-	$panggil_nama_perkiraan = $this->db->query("SELECT nama FROM COA WHERE no_perkiraan = '$keluar_dari' and bln='$bln' and thn='$thn' and kdcab='$kode_cabang' ORDER BY no_perkiraan");
+	$panggil_nama_perkiraan = $this->db->query("SELECT nama FROM coa WHERE no_perkiraan = '$keluar_dari' and bln='$bln' and thn='$thn' and kdcab='$kode_cabang' ORDER BY no_perkiraan");
 	
 	foreach($panggil_nama_perkiraan->result() as $row4){		
 		$nama_coa2 = $row4->nama;

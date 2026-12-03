@@ -126,7 +126,7 @@ foreach($data_keluardr as $row3){
 		<td><?=$reff_byr?></td>	
 	</tr>
 	<?php
-		$panggil_nama_perkiraan = $this->db->query("SELECT nama FROM COA WHERE no_perkiraan = '$keluar_dari' ORDER BY no_perkiraan;");
+		$panggil_nama_perkiraan = $this->db->query("SELECT nama FROM coa WHERE no_perkiraan = '$keluar_dari' ORDER BY no_perkiraan;");
 	
 			foreach($panggil_nama_perkiraan->result() as $row4){
 				$nama_coa = $row4->nama;

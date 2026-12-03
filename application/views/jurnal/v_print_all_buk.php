@@ -61,7 +61,7 @@
 
 								$kode_cabang	= $this->session->userdata('kode_cabang');
 								
-								$data_buk_coa	= $this->db->query("SELECT * FROM COA WHERE no_perkiraan = '$uang_keluar_dari' and bln='$bln' and thn='$thn' and kdcab='$kode_cabang'")->result();
+								$data_buk_coa	= $this->db->query("SELECT * FROM coa WHERE no_perkiraan = '$uang_keluar_dari' and bln='$bln' and thn='$thn' and kdcab='$kode_cabang'")->result();
 								if($data_buk_coa > 0){
 									foreach($data_buk_coa as $brs_coa){
 										$nama_coa = $brs_coa->nama;

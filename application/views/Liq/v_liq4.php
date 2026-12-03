@@ -1,6 +1,6 @@
 <link rel="stylesheet" href="<?= base_url("assets/pdf/style.css"); ?>">
 <?php
-error_reporting(E_ALL & ~E_NOTICE);
+error_reporting(E_ALL & ~E_NOTICE & ~E_WARNING & ~E_DEPRECATED);
 ?>
 <div id="space"></div>
 <!-- <table class="gridtable" width="100%"> -->

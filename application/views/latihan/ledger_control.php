@@ -26,7 +26,7 @@
 								<select type="text" name="level" class="form-control" onchange="this.form.submit()">
 									<option value=""> -- Pilih Level --</option>
 									<?php
-									$nm_level = array(All, 'Level 1', 'Level 2', 'Level 3', 'Level 4', 'Level 5');
+									$nm_level = array('All', 'Level 1', 'Level 2', 'Level 3', 'Level 4', 'Level 5');
 									$levels        =  $this->input->post('level');
 
 									for ($i = 0; $i <= 5; $i++) {

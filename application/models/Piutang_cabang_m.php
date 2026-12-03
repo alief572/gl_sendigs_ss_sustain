@@ -143,6 +143,3 @@ public function piutang_cabang_bln(){
 		} 
 	}
 }
-	?>
-	
-	

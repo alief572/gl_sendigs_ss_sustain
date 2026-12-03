@@ -1,5 +1,5 @@
 <?php $this->load->view('header');
-error_reporting(E_ALL & ~E_NOTICE);
+error_reporting(E_ALL & ~E_NOTICE & ~E_WARNING & ~E_DEPRECATED);
 ?>
 <section class="content-header">
 	<h1> Multi BUM

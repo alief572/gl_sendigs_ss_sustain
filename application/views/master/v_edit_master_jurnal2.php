@@ -1,6 +1,6 @@
 <?php
 $this->load->view('header');
-error_reporting(E_ALL & ~E_NOTICE);
+error_reporting(E_ALL & ~E_NOTICE & ~E_WARNING & ~E_DEPRECATED);
 $Arr_Coa		= array();
 $Arr_Coa_bank	= array();
 $Arr_Menu	    = array();

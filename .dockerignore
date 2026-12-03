@@ -1,0 +1,10 @@
+.git
+.env
+.private-coa-sync
+.env.*
+node_modules
+error_log
+application/cache/*
+application/logs/*
+application/config/development
+*.sql

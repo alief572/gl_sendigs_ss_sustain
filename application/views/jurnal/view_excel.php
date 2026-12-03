@@ -4,7 +4,7 @@
 	}
 </style>
 <?php
-error_reporting(E_ALL & ~E_NOTICE);
+error_reporting(E_ALL & ~E_NOTICE & ~E_WARNING & ~E_DEPRECATED);
 header("Content-type: application/octet-stream");
 header("Content-Disposition: attachment; filename=BUK_$tanggal-_-$tanggal2.xls"); //ganti nama sesuai keperluan
 header("Pragma: no-cache");

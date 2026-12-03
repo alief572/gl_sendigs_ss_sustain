@@ -537,7 +537,8 @@ class Jurnal extends CI_Controller
 			</head>
 			<body>';
 			$after = '</body></html>';
-			//echo count($html);
+			$html = (array) $html; // lewat URL isinya string tunggal
+			$data_html = '';
 			if (count($html) > 0) {
 				foreach ($html as $key => $value) {
 					$data_html .= $value;
@@ -672,7 +673,8 @@ class Jurnal extends CI_Controller
 			</head>
 			<body>';
 			$after = '</body></html>';
-			//echo count($html);
+			$html = (array) $html; // lewat URL isinya string tunggal
+			$data_html = '';
 			if (count($html) > 0) {
 				foreach ($html as $key => $value) {
 					$data_html .= $value;

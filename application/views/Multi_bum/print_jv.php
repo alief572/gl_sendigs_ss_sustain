@@ -19,7 +19,7 @@
     }
 </style>
 <?php
-error_reporting(E_ALL & ~E_NOTICE);
+error_reporting(E_ALL & ~E_NOTICE & ~E_WARNING & ~E_DEPRECATED);
 $urutan = 0;
 $no_jv = explode(",", $nomor_jv);
 
@@ -59,7 +59,7 @@ foreach ($no_jv as $key => $nojv) {
 
     $kode_cabang    = $this->session->userdata('kode_cabang');
     $nokir_kasbank1  = $ar_jur_kasbank[$urutan]['no_perkiraan'];
-    $data_buk_coa1    = $this->m_list->getSQL("SELECT * FROM COA WHERE no_perkiraan = '$nokir_kasbank1' and bln='$bln' and thn='$thn' and kdcab='$kode_cabang'")->row();
+    $data_buk_coa1    = $this->m_list->getSQL("SELECT * FROM coa WHERE no_perkiraan = '$nokir_kasbank1' and bln='$bln' and thn='$thn' and kdcab='$kode_cabang'")->row();
 
     $i            = 0;
     $j            = 1;
@@ -157,7 +157,7 @@ foreach ($no_jv as $key => $nojv) {
                     $kode_cabang    = $this->session->userdata('kode_cabang');
                     $nokir_kasbank2[$i]  = $javh_detail[$i]["no_perkiraan"];
 
-                    $data_buk_coa2    = $this->db->query("SELECT * FROM COA WHERE no_perkiraan = '$nokir_kasbank2[$i]' and kdcab='$kode_cabang'")->result();
+                    $data_buk_coa2    = $this->db->query("SELECT * FROM coa WHERE no_perkiraan = '$nokir_kasbank2[$i]' and kdcab='$kode_cabang'")->result();
                     if ($nokir_kasbank2[$i] > 0) {
                         if ($data_buk_coa2 > 0) {
                             foreach ($data_buk_coa2 as $brs_coa2) {

@@ -139,7 +139,8 @@ switch (ENVIRONMENT)
 
 	case 'development':
 
-		error_reporting(-1);
+		// CI 3.1.13 memunculkan banyak E_DEPRECATED di PHP 8.2+; bukan error, jadi disembunyikan.
+		error_reporting(E_ALL & ~E_DEPRECATED);
 
 		ini_set('display_errors', 1);
 

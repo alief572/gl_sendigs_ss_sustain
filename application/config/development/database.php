@@ -153,10 +153,10 @@ $db['default'] = array(
 
     'dsn'    => '', //http://103.228.117.98/gl/index.php/login
 
-    'hostname' => 'db',
-    'username' => 'root',
-    'password' => 'root',
-    'database' => 'db_sendigs_ss_sustain',
+    'hostname' => getenv('DB_HOST') ?: 'db',
+    'username' => getenv('DB_USERNAME') ?: '',
+    'password' => getenv('DB_PASSWORD') ?: '',
+    'database' => 'db_sendigs_ss_stm',
     'dbdriver' => 'mysqli',
 
     'dbprefix' => '',
@@ -187,13 +187,13 @@ $db['default'] = array(
     'ports' => 3306
 
 );
+
 $db['accounting'] = array(
     'dsn'    => '',
-    'hostname' => 'db',
-    'username' => 'root',
-    'password' => 'root',
-    'database' => 'db_sendigs_ss_sustain',
-
+    'hostname' => getenv('DB_HOST') ?: 'db',
+    'username' => getenv('DB_USERNAME') ?: '',
+    'password' => getenv('DB_PASSWORD') ?: '',
+    'database' => 'db_sendigs_ss_stm',
     'dbdriver' => 'mysqli',
     'dbprefix' => '',
     'pconnect' => FALSE,
