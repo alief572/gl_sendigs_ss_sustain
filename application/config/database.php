@@ -187,26 +187,4 @@ $db['default'] = array(
 	'ports' => 3306
 
 );
-$db['accounting'] = array(
-	'dsn'	=> '',
-	'hostname' => 'localhost',
-	'username' => 'sendigs_ss',
-	'password' => 'kas3ISsj)(*ushsHAdj',
-	'database' => 'db_sendigs_ss_sustain',
-
-	'dbdriver' => 'mysqli',
-	'dbprefix' => '',
-	'pconnect' => FALSE,
-	'db_debug' => (ENVIRONMENT !== 'production'),
-	'cache_on' => FALSE,
-	'cachedir' => '',
-	'char_set' => 'utf8',
-	'dbcollat' => 'utf8_general_ci',
-	'swap_pre' => '',
-	'encrypt' => FALSE,
-	'compress' => FALSE,
-	'stricton' => FALSE,
-	'failover' => array(),
-	'save_queries' => TRUE,
-	'ports' => 3306
-);
+$db['accounting'] = $db['default']; // sama dengan default, kredensial cukup diatur di satu tempat

@@ -188,25 +188,4 @@ $db['default'] = array(
 
 );
 
-$db['accounting'] = array(
-    'dsn'    => '',
-    'hostname' => getenv('DB_HOST') ?: 'db',
-    'username' => getenv('DB_USERNAME') ?: '',
-    'password' => getenv('DB_PASSWORD') ?: '',
-    'database' => 'db_sendigs_ss_stm',
-    'dbdriver' => 'mysqli',
-    'dbprefix' => '',
-    'pconnect' => FALSE,
-    'db_debug' => (ENVIRONMENT !== 'production'),
-    'cache_on' => FALSE,
-    'cachedir' => '',
-    'char_set' => 'utf8',
-    'dbcollat' => 'utf8_general_ci',
-    'swap_pre' => '',
-    'encrypt' => FALSE,
-    'compress' => FALSE,
-    'stricton' => FALSE,
-    'failover' => array(),
-    'save_queries' => TRUE,
-    'ports' => 3306
-);
+$db['accounting'] = $db['default']; // sama dengan default, kredensial cukup diatur di satu tempat
